@@ -1,3 +1,5 @@
+![Diagrama de flujo](./diagrama_de_flujo_michispa.jpg)
+
 Algoritmo GestionReservaMichiSpa
 
     // 1. Declaración e Inicialización de Variables
