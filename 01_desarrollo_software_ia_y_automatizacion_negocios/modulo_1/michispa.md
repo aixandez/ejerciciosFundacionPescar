@@ -30,7 +30,7 @@ turnoConfirmado, Booleano (Boolean), false, Estado final que indica si la reserv
 
 Algoritmo GestionReservaMichiSpa
 
-    // 1. Declaración e Inicialización de Variables
+// 1. Declaración e Inicialización de Variables
     Definir nombreCliente, servicioSeleccionado, fechaTurno, horaTurno, codigoCupon Como Texto
     Definir precioBase, duracionMinutos, descuento, precioFinal, cupoDisponible Como Numero
     Definir esClienteVIP, turnoConfirmado Como Booleano
