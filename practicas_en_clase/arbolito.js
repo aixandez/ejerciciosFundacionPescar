@@ -1,3 +1,18 @@
+/*Objetivo
+En equipo, programar en JavaScript puro un algoritmo que dibuje un arbolito de Navidad en la consola aplicando todo lo visto en el Módulo 2 (variables, tipos de datos, operadores, condicionales y bucles).
+
+Reglas 
+Nada hardcodeado: El código debe arrancar con una variable let altura = 7;. Cuando pase por las salas vamos a cambiar ese número para comprobar que el árbol se dibuja y escala solo.
+Validación con condicionales y operadores: Verificar que altura esté dentro de un rango válido (sugiero que sea entre 3 y 20). Si no cumple, mostrar un mensaje de error y no dibujar el árbol.
+JS básico (no usen.repeat()): Tanto los espacios como las hojas y el tronco hay que armarlo usando bucles (for y/o while) y concatenando texto paso a paso (linea = linea + "*").
+Estructura mínima: Copa simétrica y tronco centrado.
+
+Bonus
+Colocar una estrella en la punta.
+Repartir adornos (o, @, +) dentro de la copa usando condicionales y el operador módulo (%) sin tapar los bordes.
+Hacer un contador de adornos y mostrar un mensaje final distinto según qué tan cargado quedó el árbol.
+Sumar detalles creativos: regalos en la base, tronco con altura variable o un mensaje festivo. */
+
 let altura = 8;
 let esValido = true;
 

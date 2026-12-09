@@ -1,0 +1,18 @@
+Objetivo
+Diseñar el algoritmo y redactar el pseudocódigo correspondiente para simular una extracción de efectivo en un cajero automático.
+
+Sintaxis de referencia
+INICIO / FIN
+DEFINIR — Declaración de variables (saldo, pin, monto)
+LEER — Ingreso de datos por parte del usuario
+MOSTRAR — Salida de mensajes en pantalla
+SI ... ENTONCES ... SINO ... FIN SI — Estructuras condicionales
+MIENTRAS ... HACER ... FIN MIENTRAS — Estructuras repetitivas
+
+Requerimientos obligatorios
+Definir un PIN correcto preestablecido (por ejemplo, 7777) y un saldo inicial de $100.000.
+Solicitar el PIN al usuario. En caso de ser incorrecto, informar el error y finalizar la ejecución.
+Si el PIN es válido, solicitar el monto a retirar.
+Verificar que el importe ingresado sea válido y que exista saldo suficiente para realizar la operación.
+Si la validación resulta exitosa, descontar el monto e informar el saldo restante. En caso contrario, indicar el motivo específico del rechazo.
+
